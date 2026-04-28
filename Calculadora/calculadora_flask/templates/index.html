@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora con Flask </title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+
+</head>
+<body>
+    <div class="Calculadora">
+        <h1>Calculadora con Flask</h1>
+
+        <form method="POST">
+
+            <input type="number" name="num1" step="any" placeholder="primer numero" required>
+
+            <input type="number" name="num2" step="any" placeholder="segundo numero" required>
+
+            <select name="operacion" >
+                <option value="suma">suma</option>
+                <option value="resta">resta</option>
+                <option value="multiplicacion">multiplicacion</option>
+                <option value="division">division</option>
+            </select>
+
+            <button type="submit">Calcular</button>
+
+        </form>
+
+        <h2>Resultado : {{ resultado }}</h2>
+
+    </div>
+    
+</body>
+</html>
